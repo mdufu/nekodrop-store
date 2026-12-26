@@ -809,6 +809,17 @@
     },
     {
       "type": "theme",
+      "id": "phosphor-lab",
+      "name": "Phosphor Lab",
+      "author": "zheznanohana",
+      "version": "1.0.0",
+      "download": "https://raw.githubusercontent.com/zheznanohana/nekodrop-store/main/themes/phosphor-lab/phosphor-lab.nekotheme",
+      "sha256": "c1b2d5f8be56fd4a3226a6cb42aaa403dd5e1412243842234d34e398253d4b06",
+      "size": 44762,
+      "preview": "https://raw.githubusercontent.com/zheznanohana/nekodrop-store/main/themes/phosphor-lab/preview.png"
+    },
+    {
+      "type": "theme",
       "id": "pixel-pop",
       "name": "Pixel Pop",
       "author": "zheznanohana",
