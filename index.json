@@ -787,6 +787,17 @@
     },
     {
       "type": "theme",
+      "id": "m3-pollen",
+      "name": "Pollen · M3 Expressive",
+      "author": "Codex",
+      "version": "1.2.0",
+      "download": "https://raw.githubusercontent.com/zheznanohana/nekodrop-store/main/themes/m3-pollen/m3-pollen.nekotheme",
+      "sha256": "db088ea9898d362e29397ab4116f3e636741b0c09e0cafe4e1f4980e6b97bb0d",
+      "size": 73804,
+      "preview": "https://raw.githubusercontent.com/zheznanohana/nekodrop-store/main/themes/m3-pollen/preview.png"
+    },
+    {
+      "type": "theme",
       "id": "off-axis",
       "name": "Off Axis · Suprematism",
       "author": "zheznanohana",
