@@ -43,6 +43,56 @@
     {
       "manifest": {
         "api": 3,
+        "id": "io.github.wzp100.android-otp",
+        "name": {
+          "zh": "安卓短信验证码",
+          "en": "Android SMS OTP"
+        },
+        "description": {
+          "zh": "在侧栏选择已配对的安卓手机，通过蓝牙 MAP 自动复制新短信中的 4–8 位验证码。手机无需安装应用，只需允许消息访问。",
+          "en": "Copy 4–8 digit codes from new SMS on a paired Android phone via Bluetooth MAP. Allow message access on the phone. No mobile app required. Existing messages are skipped."
+        },
+        "version": "0.3.0",
+        "kind": "integration",
+        "category": "integration",
+        "minNekodrop": "3.4.4",
+        "entry": {
+          "type": "exe",
+          "program": "AndroidOtp.exe"
+        },
+        "permissions": [
+          "bluetooth",
+          "clipboard",
+          "ui-bar",
+          "notify"
+        ],
+        "settings": [
+          {
+            "key": "phone",
+            "type": "text",
+            "label": {
+              "zh": "备用蓝牙地址（选填）",
+              "en": "Fallback Bluetooth address (optional)"
+            },
+            "hint": {
+              "zh": "优先在侧栏「安卓短信验证码」选择手机。列表中没有设备时，可填写地址，例如 12:34:56:78:9A:BC。",
+              "en": "Select a paired phone in the sidebar. If missing, enter its address, e.g. 12:34:56:78:9A:BC."
+            },
+            "default": "",
+            "maxLength": 17
+          }
+        ],
+        "publisher": "wzp100",
+        "homepage": "https://github.com/wzp100/nekodrop-android-otp"
+      },
+      "download": "https://github.com/wzp100/nekodrop-android-otp/releases/download/v0.3.0/io.github.wzp100.android-otp-0.3.0.nekoplugin",
+      "sha256": "807bfa374a911d48efc0ca92fcc21a5f0b7eea7ee915873fd4a17516f9959811",
+      "size": 3119892,
+      "repo": "wzp100/nekodrop-android-otp"
+    },
+    {
+      "manifest": {
+        "api": 3,
         "id": "io.github.zheznanohana.nas-drop",
         "name": {
           "en": "NAS / WebDAV / SFTP",
@@ -771,6 +821,42 @@
       "sha256": "754fa17b9cbcf0376192f6a303578c5f19a1d3c69227aa69e561de96aab8497e",
       "size": 9063212,
       "repo": "zheznanohana/nekodrop-plugin-taildrop"
+    },
+    {
+      "manifest": {
+        "api": 3,
+        "id": "local.nekomouse",
+        "name": {
+          "zh": "轻点 · 蓝牙鼠标",
+          "en": "Neko Mouse"
+        },
+        "description": {
+          "zh": "用电脑键鼠控制 iPhone 或 iPad，按 Esc 返回。首次使用请按页面提示，在插件目录双击自带的 NekoMouse.exe 启动沙盒外助手。iPhone 需开启辅助触控。手动接管无需虚拟屏，自动跨屏需 Amyuni 驱动。",
+          "en": "Control an iPhone or iPad with your mouse and optional keyboard. Press Esc to return. Run the included NekoMouse.exe outside the sandbox from the plugin folder. iPhone requires AssistiveTouch. Automatic switching requires the Amyuni driver."
+        },
+        "version": "0.9.2",
+        "minNekodrop": "3.8.2",
+        "kind": "integration",
+        "category": "tool",
+        "entry": {
+          "type": "exe",
+          "program": "NekoMouse.exe",
+          "args": []
+        },
+        "permissions": [
+          "ui-bar",
+          "ui-menu",
+          "bluetooth",
+          "clipboard"
+        ],
+        "firewall": [],
+        "settings": [],
+        "publisher": "Neko Mouse"
+      },
+      "download": "https://github.com/mdufu/nekodrop_qd/releases/download/v0.9.2/local.nekomouse-0.9.2.nekoplugin",
+      "sha256": "fb2d453e22f8fa47053c5788161a1fd150a1899780bb7d118c2b493e73ff5e90",
+      "size": 274513,
+      "repo": "mdufu/nekodrop_qd"
     }
   ],
   "themes": [
